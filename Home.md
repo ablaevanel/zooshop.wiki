@@ -1,1 +1,2 @@
-Welcome to the zooshop wiki!
+Добро пожаловать в Zooshop wiki :)
+Здесь вы можете прочитать про то, как быстро начать работу с сайтом Zooshop.
